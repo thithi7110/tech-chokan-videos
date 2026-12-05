@@ -1,0 +1,12 @@
+GitHubの偽MCPサーバーが、AIエージェントの起動と同時に動き出す仕組みを図で説明します。ツール実行の承認より前に動くので、承認画面では止められません。
+
+▶ 今朝のテックニュース全18本の本編はこちら
+{MAIN_URL}
+
+出典：Fake MCP Servers on GitHub Target Claude and Cursor Users（The Hacker News）
+https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：VOICEVOX:四国めたん
+
+#Shorts #テック朝刊 #MCP #Claude #セキュリティ

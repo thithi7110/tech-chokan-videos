@@ -1,0 +1,55 @@
+楽天証券が情報漏えいの原因を公表し、入口はWAFの設定が漏れた検証環境でした。109シネマズの休館、ChromeによるP-256認証局の信頼停止もまとめています。
+各ニュースで、誰に関係し、今日なにをすればよいかを書いています。
+
+00:00 オープニング
+00:14 ⚠️ 楽天証券、漏えいの入口は検証環境
+00:46 ⚠️ 109シネマズ、不正アクセスで7日は休館
+01:15 Chrome、P-256の認証局を2027年3月から信頼停止
+01:44 ⚠️ NTTデータのローン基盤に不正アクセス、8金融機関が受付停止
+02:12 富岳への不正アクセス、原因は「設定の組み合わせ」
+02:41 メルカリ、スマホのマイナカードで本人確認
+03:08 AIの速さに、チームのやり方が追いつかなかった
+03:38 マネージャーの仕事はAIでどう変わったか
+04:03 わざと脆弱なアプリで、35種類の攻撃を学ぶ
+04:30 欧州の公開AIモデル「Prelude 9B」
+04:55 AIエージェントの事故108件を再現、同じミスが最大3割
+05:25 Qwen4-35B-A3B、手元で動く新モデルを公開
+05:44 AWSとOpenAI、導入支援のエンジニアを共同で派遣
+06:09 NixOS 26.11が公開、26.05は年末で終了
+06:31 JR東日本アプリ、機能を減らして年80回リリース
+06:56 沈黙するチームを、リーダーが任せて立て直す
+07:20 今日のまとめ
+
+■ 出典
+お客様情報漏えいに関する経緯と今後の対応について（第3報）（楽天証券）：https://www.rakuten-sec.co.jp/web/info/info20261204-02.html
+楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ（テクノエッジ）：https://www.techno-edge.net/article/2026/12/04/5908.html
+楽天証券、情報漏えいの被害に補償へ（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003742/
+109シネマズ、不正アクセスで「休館」（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003741/
+Keeping HTTPS Connections Safe in Chrome（Google）：https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Google Chrome to Distrust P-256 CA Keys in March 2027（The Hacker News）：https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+NTTデータ漏えいで8金融機関がローン申し込みシステム停止（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003730/
+「富岳」不正アクセス、「設定の組み合わせ」突かれる（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003715/
+メルカリが「DC API」日本初導入（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003727/
+AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値（Speee）：https://tech.speee.jp/entry/ai-speed-failures-engineer-value
+この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった（Zenn）：https://zenn.dev/mkj/articles/deaf2850ac7e69
+脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話（Qiita）：https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a
+Prelude 9B open European model（OpenEuroLLM）：https://openeurollm.eu/blog/prelude-announcement
+AIエージェントの“やらかし”108件の再現性をテスト（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003638/
+「Qwen4-35B-A3B」無償公開（PC Watch）：https://pc.watch.impress.co.jp/docs/news/2161928.html
+Qwen4-35B-A3B（Hugging Face）：https://huggingface.co/Qwen/Qwen4-35B-A3B
+AWSとOpenAIが協力してFDEを展開へ（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/04/2000003712/
+NixOS 26.11 released（NixOS）：https://nixos.org/blog/announcements/2026/nixos-2611/
+JR東日本アプリが“全部盛り”をやめた理由（Agile Journey）：https://agilejourney.uzabase.com/entry/2026/12/03/103000
+空気が重かったチームを、愚者のふりをして立て直した話（Qiita）：https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f
+
+■ 今後30日のカンファレンス・イベント
+12/7(月)〜12/9(水) Open Source Summit Japan 2026（虎ノ門ヒルズフォーラム）：https://events.linuxfoundation.org/open-source-summit-japan/
+12/10(木) PyTorch Day Japan 2026（東京）：https://events.linuxfoundation.org/pytorch-day-japan/
+12/12(土) Developers Boost 2026（秋葉原UDX）：https://event.shoeisha.jp/devboost/20261212
+12/14(月)〜12/15(火) AI Engineering Summit Tokyo 2026（浜松町コンベンションホール＋オンライン）：https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/en
+12/19(土) JAWS-UG AI Builders Day 2026（AWS Japan 麻布台オフィス）：https://jawsug.connpass.com/event/401200/
+
+※ 内容は各記事の要約です。最新情報・正確な対応手順は必ず各公式情報をご確認ください。
+音声：VOICEVOX:四国めたん
+
+#テックニュース #エンジニア #情報漏えい #楽天証券 #TLS証明書 #テック朝刊

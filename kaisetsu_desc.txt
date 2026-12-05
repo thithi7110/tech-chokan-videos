@@ -1,0 +1,25 @@
+GitHubに貼るSSHの公開鍵は、なぜ誰に見られても大丈夫なのか。RSAの署名の仕組みを、小さな数の計算で確かめます。
+
+▶ この話題が出てきたテック朝刊（ニュースまとめ）
+https://youtu.be/o___DIk8obE
+
+00:00 はじめに
+00:17 こんな場面：鍵は2つでき、渡すのは片方だけ
+00:46 ひとことで：実印で押し、登録した印影で確かめる
+01:17 昔は：パスワードは毎回、秘密そのものを送る
+01:48 仕組み：秘密鍵で作った数を、公開鍵で元に戻す
+02:21 よくある誤解：守っているのは、数を分ける難しさ
+03:10 現場では：自分の鍵の種類と長さを、今日見ておく
+03:46 まとめ
+
+■ 出典・参考
+Generating a new SSH key and adding it to the ssh-agent（GitHub Docs）：https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+RFC 4252 The Secure Shell (SSH) Authentication Protocol（IETF）：https://www.rfc-editor.org/rfc/rfc4252
+NIST IR 8547 最終版についての解説（Cloud Security Alliance）：https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ir8547-pqc-transition-20261030-csa-st/
+RSA (cryptosystem)（Wikipedia）：https://en.wikipedia.org/wiki/RSA_(cryptosystem)
+
+テック朝刊は毎朝6時、エンジニア向けのテックニュースをまとめています。
+※ 内容は公開情報をもとにした解説です。最新情報・正確な手順は必ず各公式情報をご確認ください。
+音声：VOICEVOX:四国めたん
+
+#テック朝刊 #RSA暗号 #公開鍵暗号 #SSH #セキュリティ #エンジニア

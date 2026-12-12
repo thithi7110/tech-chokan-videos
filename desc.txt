@@ -1,0 +1,44 @@
+はてなブログで、外部URLの内容を取得する機能から社内サーバーに入られ、128人のアカウントがなりすまされました。GitLabの画面に入っていたAIエージェント向けの隠し指示、食べログの開発環境からの漏えいもまとめています。
+各ニュースで、誰に関係し、今日なにをすればよいかを書いています。
+
+00:00 オープニング
+00:16 はてなブログ、脆弱性を突かれ128人がなりすまし被害
+00:47 GitLab、画面にAIエージェント向けの隠し指示
+01:19 食べログ、開発環境から約8.5万件が漏えい
+01:56 常時動くAI「Claude Duet」、日本でも有料プランで正式に
+02:27 楽天証券、KARTE経由でも最大156万件が漏えい
+02:59 サッカー協会アプリ、約250万件に漏えいのおそれ
+03:27 国税庁サイト停止続く、「不審な通信」を検知
+03:52 AIで浮いた時間、85%が別の仕事に
+04:22 AI駆動開発、不確かな工程を重ねると崩れる
+04:50 エンジニアは「事業に強い」か「守りに強い」か
+05:17 Google、93言語の文字起こしモデルを公開
+05:45 Rust製のWindows向けファイラー「Arke」
+06:12 TIMEの今年の人に、AnthropicのアモデイCEO
+06:33 今日のまとめ
+
+■ 出典
+「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（はてな）：https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000
+GitLab Pushes a Prompt Injection to Every Instance（Mubelotix）：https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+同上（Hacker News 549pt）：https://news.ycombinator.com/item?id=50843712
+「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003942/
+Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003939/
+楽天証券も「KARTE」経由で漏えい　顧客情報最大156万8000件（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003941/
+“お詫び金2000円”の楽天証券、初会見で語ったこと（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003977/
+サッカー協会アプリ、約250万件に漏えいのおそれ（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003944/
+国税庁サイト停止続く　「不審な通信」で9日夜からメンテ（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003938/
+AI活用で浮いた時間、85％が別の仕事に（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003900/
+地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている（Zenn／はてブ 108users）：https://zenn.dev/karamage/articles/b43b54961559ea
+Google、音声文字起こし特化の「Gemini Transcribe 1」発表（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003953/
+「Rust」＋「GPUI」で速さを追求したファイラー「Arke」（窓の杜）：https://forest.watch.impress.co.jp/docs/review/2163895.html
+TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/11/2000003936/
+
+■ 今後30日のカンファレンス・イベント
+12/12(土) Developers Boost 2026（秋葉原UDX）：https://event.shoeisha.jp/devboost/20261212
+12/14(月)〜12/15(火) AI Engineering Summit Tokyo 2026（浜松町コンベンションホール＋オンライン）：https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/en
+12/19(土) JAWS-UG AI Builders Day 2026（AWS Japan 麻布台オフィス）：https://jawsug.connpass.com/event/401200/
+
+※ 内容は各記事の要約です。最新情報・正確な対応手順は必ず各公式情報をご確認ください。
+音声：VOICEVOX:四国めたん
+
+#テックニュース #エンジニア #情報漏えい #セキュリティ #はてなブログ #生成AI

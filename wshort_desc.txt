@@ -1,0 +1,20 @@
+マルウェアは、悪さをするソフト全部の呼び名。1Passwordの例で、私物のパソコンから会社へ広がった流れを図解します。
+同社は、お客さんが預けたパスワードの保管庫は盗まれていないと説明しています。
+
+💬 私物のパソコン、仕事にも使う？（使う／ときどき／使わない）（コメントで教えてください）
+
+▶ 毎朝6時のテックニュース（本編）はこちら
+{MAIN_URL}
+
+出典：
+November 2026 security incident: Root cause and remediation（1Password公式）
+https://1password.com/blog/security-incident-root-cause-remediation-nov-2026
+1Password links November security breach to fake job interview（BleepingComputer）
+https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+Windows セキュリティ アプリのウイルスと脅威の保護（Microsoft サポート）
+https://support.microsoft.com/ja-jp/windows/4028485
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：Qwen3-TTS（ミケ・プーチ：オリジナル音声）
+
+#Shorts #テック朝刊 #マルウェア #セキュリティ #1Password

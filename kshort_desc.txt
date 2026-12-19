@@ -1,0 +1,16 @@
+AIの中にある数字をおおざっぱにすると、読み込みに使うメモリが約16GBから約4GBに減ります（Llama 3.1 8Bの例）。「量子化」の仕組みと、かしこさへの影響を図で説明します。
+
+💬 あなたのPC、メモリは何GB？（コメントで教えてください）
+
+▶ 今朝の本編
+{MAIN_URL}
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：Qwen3-TTS（ミケ・プーチ：オリジナル音声）
+
+■ 出典
+Llama 3.1 の必要メモリ（Hugging Face）：https://huggingface.co/blog/llama31
+量子化の精度の比較（論文）：https://arxiv.org/abs/2411.02355
+長い文章でのテスト（Red Hat）：https://developers.redhat.com/articles/2024/02/03/how-well-do-quantized-models-handle-long-context-tasks
+
+#テック朝刊 #量子化 #生成AI #ローカルLLM #エンジニア

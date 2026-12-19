@@ -1,0 +1,54 @@
+ファミマの印刷アプリへの不正アクセス、1Passwordへの侵入のきっかけになった偽の採用面接、今日失効するサーバー証明書などを扱います。
+各ニュースで、誰に関係し、今日なにをすればよいかを書いています。
+
+00:00 オープニング
+00:16 ファミマの印刷アプリ、36万件漏えいか
+00:39 1Password侵入、始まりは偽の採用面接
+01:09 AIのコードを証明する新言語「Rattle」
+01:35 ⚠️ サーバー証明書が今日一斉に失効、一部は22日へ
+01:57 えきねっと、JRE ID 1万3336人分が漏えい
+02:20 ⚠️ Keycloak、他人の管理者権限を奪える弱点
+02:43 ジモティー、名前と生年月日で会員とわかる仕様
+03:04 ⚠️ Redis社に侵入、配布用の署名鍵を交換
+03:29 メルカリ、社内用の窓口が外から使える状態に
+03:51 ⚠️ SonicWallの社外接続機器に重大な弱点
+04:13 年末年始、サービスをあえて止める会社が続く
+04:35 手元のPCで動くAI、2026年のまとめ
+04:58 Yahoo!の新規登録、LINE連携は「必須ではない」
+05:18 Mistral 5、中身を公開した2つのモデル
+05:42 AWS、作り直さずに構成の名前を変えられる
+06:03 AI時代でも、土台の知識は学び続ける
+06:25 DeNA、Mac約2200台のログインを自社製に
+06:49 今日のまとめ
+
+■ 出典
+ファミマの印刷アプリに不正アクセス（MediaDogs）：https://mediadogs.jp/2026/12/18/familymart-network-print-data-leak/
+ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ（NHK・はてブ56）：https://news.web.nhk/newsweb/na/nd-20261218de93978
+1Password links November security breach to fake job interview（BleepingComputer）：https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+Anthropic Releases Rattle（officechai）：https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/
+サーバ証明書の一斉失効、一部を22日に延期（ITmedia NEWS・はてブ30）：https://www.itmedia.co.jp/news/article/2612/18/2000004197/
+「えきねっと」への不正アクセスでJRE IDが漏えい（INTERNET Watch・はてブ139）：https://internet.watch.impress.co.jp/docs/news/2166125.html
+Keycloak Identity Brokering Account Takeover（Ostorlab・HN 370pt）：https://blog.ostorlab.co/keycloak-broker-account-takeover-cve-2026-127227.html
+Keycloak Account Takeover CVE-2026-127227（Outpost24）：https://outpost24.com/blog/keycloak-cve-2026-127227-who-is-exposed/
+不正アクセスによる個人情報の漏えいに関するお知らせ（ジモティー公式）：https://jmty.co.jp/archives/27260/news_release/
+Redis suffers security breach（BleepingComputer）：https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+確認・管理記録の情報流出の可能性について（メルカリ公式）：https://about.mercari.com/press/news/articles/20261218_incidentreport/
+メルカリ、一部APIが外部からアクセスできる状態だった（INTERNET Watch・はてブ19）：https://internet.watch.impress.co.jp/docs/news/2166126.html
+SonicWall warns of critical SMA1000 flaw（BleepingComputer）：https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
+年末年始は「サービスを止める」（ITmedia NEWS・はてブ130）：https://www.itmedia.co.jp/news/article/2612/18/2000004180/
+2026年のローカルLLMまとめ（きしだのHatena・はてブ227）：https://nowokay.hatenablog.com/entry/2026/12/18/030822
+Yahoo! JAPAN ID新規登録時のLINE連携「必須ではない」（ITmedia NEWS・はてブ155）：https://www.itmedia.co.jp/news/article/2612/18/2000004184/
+Mistral 5 Nano and Flash（Mistral AI・HN 1340pt）：https://mistral.ai/news/mistral-5/
+AWS CloudFormation introduces stack alias（AWS）：https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/
+AI時代でも学び続ける（note・はてブ128）：https://note.com/suthio/n/n0d5f1fd7ea09
+約2200台のMacの認証先を「内製IdP」へ（＠IT・はてブ30）：https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news103.html
+
+■ 今後30日のカンファレンス・イベント
+12/19(土) JAWS-UG Presents - AI Builders Day 2026（AWS Japan 麻布台オフィス）：https://jawsug.connpass.com/event/401200/
+1/6(水)〜1/8(金) Regional Scrum Gathering Tokyo 2027（ベルサール羽田空港＋オンライン）：https://2027.scrumgatheringtokyo.org/
+1/8(金)〜1/9(土) BuriKaigi 2027（富山国際会議場）：https://burikaigi.dev/
+
+※ 内容は各記事の要約です。最新情報・正確な対応手順は必ず各公式情報をご確認ください。
+音声：Qwen3-TTS（ミケ：オリジナル音声）
+
+#テックニュース #エンジニア #セキュリティ #ファミマ #1Password #生成AI

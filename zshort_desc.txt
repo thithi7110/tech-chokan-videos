@@ -1,0 +1,18 @@
+Googleの新しいAI「Gemini Helium」。単価は前のモデルと同じなのに、費用が下がる理由を図解で。
+
+💬 新しいAI、すぐ試す？様子を見る？（コメントで教えてください）
+
+※ 40%以上・20〜30%の数字は、Googleの発表・試算です。
+
+▶ 今朝のテックニュース（本編）はこちら
+{MAIN_URL}
+
+■ 参考
+Introducing Gemini Helium（Google）：https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+Gemini API の料金（Google）：https://ai.google.dev/gemini-api/docs/pricing
+Google announces 'Gemini Helium'（9to5Google）：https://9to5google.com/2026/12/18/gemini-helium/
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：Qwen3-TTS（ミケ・プーチ：オリジナル音声）
+
+#テック朝刊 #Gemini #GeminiHelium #生成AI #Google

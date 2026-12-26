@@ -1,0 +1,46 @@
+マイナポータルの申請システムで約30万人分の漏えいのおそれ、AIエージェントにまとめ役を置く使い方、Linuxのanacronに1年潜んだ裏口など全9本です。
+各ニュースで、誰に関係し、今日なにをすればよいかを書いています。
+
+00:00 オープニング
+00:18 マイナポータルの申請で
+約30万人分の漏えいか
+00:47 AIエージェントに
+「まとめ役」を置く
+01:12 ⚠️ Linuxの定番ツール
+anacronに1年潜んだ裏口
+01:47 ⚠️ iPhoneのAirDropに
+操作なしで狙われる穴
+02:12 セカンドストリート通販
+カード情報5万4千件漏えい
+02:39 東京ガスのグループ会社
+約65万件の漏えいか
+03:05 国交省の業務メールに
+不正アクセス
+03:30 e-Taxは今日
+午前10時まで停止
+03:48 2026年末の
+AIコーディング環境
+04:14 今日のまとめ
+
+■ 出典
+マイナポータルへの不正アクセスで、約30万人の個人情報が漏えいの可能性（INTERNET Watch）：https://internet.watch.impress.co.jp/docs/news/2168096.html
+デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表（サイバーセキュリティ.com）：https://cybersecurity-jp.com/news/121630
+マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話（Zenn・いいね73）：https://zenn.dev/moshjp/articles/95942e48e245bf
+Backdoor in upstream anacron（oss-security・HN 684pt）：https://www.openwall.com/lists/oss-security/2026/12/24/12
+Anacron was backdoored, what now（Matthew Garrett・HN 214pt）：https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
+A full 0-click AirDrop chain from a TLS bug（Calif・HN 421pt）：https://calif.io/research/airdrop
+セカンドストリート、クレジットカード番号全桁を含む5万件超の情報漏えいを発表（GAME Watch）：https://game.watch.impress.co.jp/docs/news/2168178.html
+東京ガスグループ会社 約65万件の個人情報漏えいの可能性（NHK）：https://news.web.nhk/newsweb/na/nd-20261225de97845
+国交省、メール情報漏えいか 不正アクセス受け（中日新聞）：https://www.chunichi.co.jp/article/1358383
+「e-Tax」26日に一時停止 セコムトラストのサーバ証明書更新（ITmedia NEWS）：https://www.itmedia.co.jp/news/article/2612/22/2000004294/
+2026年末、AI コーディング環境の現在地（Zenn・はてブ295users）：https://zenn.dev/route06/articles/ada3490bde22a4
+
+■ 今後30日のカンファレンス・イベント
+1/6(水)〜1/8(金) Regional Scrum Gathering Tokyo 2027（ベルサール羽田空港＋オンライン）：https://2027.scrumgatheringtokyo.org/
+1/8(金)〜1/9(土) BuriKaigi 2027（富山国際会議場）：https://burikaigi.dev/
+1/20(水)〜1/22(金) JANOG59 Meeting（福井市体育館・フェニックス・プラザ）：https://www.janog.gr.jp/meeting/janog59/
+
+※ 内容は各記事の要約です。最新情報・正確な対応手順は必ず各公式情報をご確認ください。
+音声：Qwen3-TTS（ミケ：オリジナル音声）
+
+#テック朝刊 #エンジニア #マイナポータル #情報漏えい #セキュリティ #AIエージェント

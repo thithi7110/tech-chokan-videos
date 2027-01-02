@@ -1,0 +1,29 @@
+ChatGPTのデスクトップアプリがコードの変更を送っていた件、Copilotのコードレビューの請求先の変更、悪用が続くHaloPSAの欠陥など全5本です。
+各ニュースで、誰に関係し、今日なにをすればよいかを書いています。
+
+00:00 オープニング
+00:16 ChatGPTアプリ、設定オフでもコードの変更を送信
+00:50 Copilotのコードレビュー、請求先が組織に
+01:14 ⚠️ HaloPSAの欠陥、攻撃に悪用
+01:47 Claude、チャットの題名を外部の会社へ送信
+02:17 AIで実装が速くなったあとに残る仕事
+02:43 今日のまとめ
+
+■ 出典
+ChatGPT Desktop uploads local code with training and analytics off（Mooth・HN 1144pt）：https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+OpenAI confirms ChatGPT Desktop sent local Git code with analytics and training off（Data Studios）：https://www.datastudios.org/post/openai-confirms-chatgpt-desktop-sent-local-git-code-analytics-off
+Copilot code review billing will default to the organization（GitHub Changelog）：https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization
+HaloPSA urges self-hosted users to go offline amid zero-day attacks（BleepingComputer）：https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks
+HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure（SecurityWeek）：https://securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure
+Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years（The Hacker News）：https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+「手を動かすこと」自体に価値があった時代の終わり（note・はてブ303users）：https://note.com/viz2k/n/naa78d24ee1a5
+
+■ 今後30日のカンファレンス・イベント
+1/6(水)〜1/8(金) Regional Scrum Gathering Tokyo 2027（ベルサール羽田空港＋オンライン）：https://2027.scrumgatheringtokyo.org/
+1/8(金)〜1/9(土) BuriKaigi 2027（富山国際会議場）：https://burikaigi.dev/
+1/20(水)〜1/22(金) JANOG59 Meeting（福井市体育館・フェニックス・プラザ）：https://www.janog.gr.jp/meeting/janog59/
+
+※ 内容は各記事の要約です。最新情報・正確な対応手順は必ず各公式情報をご確認ください。
+音声：Qwen3-TTS（ミケ：オリジナル音声）
+
+#テックニュース #エンジニア #ChatGPT #GitHubCopilot #セキュリティ #テック朝刊

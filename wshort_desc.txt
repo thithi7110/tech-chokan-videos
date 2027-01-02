@@ -1,0 +1,17 @@
+ビデオ通話に映る知り合いが、盗み撮りされた本物の録画。FBIが公表した乗っ取りの手口を60秒で図解します。
+通話中に「更新して」と言われたときの確かめ方まで。
+
+💬 ビデオ会議、どう開いてる？ 届いたリンク／アプリから／あまり使わない（コメントで教えてください）
+
+▶ 毎朝6時のテックニュース（本編）はこちら
+{MAIN_URL}
+
+出典：DOJ takes aim at $1.2B in Binance loot as FBI disrupts North Korean scam（The Register）
+https://www.theregister.com/cyber-crime/2026/11/12/doj-takes-aim-at-12b-in-binance-loot-as-fbi-disrupts-north-korean-scam/5309523
+North Korean hackers breached Binance staff in $400M FaceStealer campaign: report（crypto.news）
+https://crypto.news/binance-employees-north-korea-facestealer-crypto-hack/
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：Qwen3-TTS（ミケ・プーチ：オリジナル音声）
+
+#Shorts #テック朝刊 #ディープフェイク #セキュリティ #ビデオ会議

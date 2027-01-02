@@ -1,0 +1,25 @@
+開発中のアプリを、localhost:番号 ではなく app1.localhost:番号 のような名前付きのアドレスで開くと、アプリごとのログインが混ざりません。
+
+💬 今日ためしてみる？ もう使ってる？ それともポート番号で十分？（コメントで教えてください）
+
+■ やり方
+1. 開発サーバーは、いつもどおり動かす
+2. ブラウザのアドレス欄に、名前を付けたアドレスを入れて開く
+   http://app1.localhost:3000
+   http://app2.localhost:4000
+3. それぞれのアプリでログインし直す（クッキーが名前ごとに分かれる）
+※ Chrome・Edge では〇〇.localhost が自分のPC（127.0.0.1）につながります。Safari では開けないことがあります。
+※ Vite の開発サーバーは、.localhost で終わる名前を初めから受け付けます。
+
+■ 参考
+When to use HTTPS for local development（web.dev）：https://web.dev/articles/when-to-use-local-https
+localhost has automatic subdomains（HN 759点の元記事）：https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+RFC 6265（クッキーはポートで分かれない）：https://datatracker.ietf.org/doc/rfc6265/
+Vite server.allowedHosts：https://vite.dev/config/server-options.html
+
+▶ 今朝の本編（{MAIN_URL}）
+
+エンジニア向けのテックニュースを毎朝6時にまとめています。
+音声：Qwen3-TTS（ミケ・プーチ：オリジナル音声）
+
+#テック朝刊 #localhost #Web開発 #エンジニア #Cookie
